@@ -1,4 +1,4 @@
-# Modern Portfolio - Ninad Daithankar
+# Modern Portfolio - Aditya Kulkarni
 
 A modern, responsive portfolio website built with React, TypeScript, and CSS.
 
@@ -119,3 +119,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Credits
 
 Original design inspired by academic portfolio templates. Built with modern web technologies for better performance and maintainability.
+(template - taken from Ninad Daithankar - ninaddaithankar.github.io )

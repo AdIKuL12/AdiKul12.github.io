@@ -16,16 +16,16 @@ const Education: React.FC = () => {
     {
       institution: 'University of Illinois Urbana-Champaign',
       period: '2024 - ongoing',
-      degree: 'Masters - Computer Science, GPA - 3.91/4',
-      details: ['Coursework: Advances in Cognitive Science, Deep Learning for Computer Vision, Natural Language Processing, Deep Generative Models, Advanced Information Retrieval, Computational Photography'],
+      degree: 'Masters - Computer Science, GPA - 3.83/4',
+      details: ['Coursework: Distributed Systems, Advanced Database Systems, Machine Learning for Software Engineering, Hot Topics for Data Management, Cloud Computing, Software Engineering, Artificial Intelligence, Database Management Systems'],
       logo: '/assets/uiuc.png',
       logoAlt: 'UIUC Logo',
-      advisor: 'Prof. Heng Ji',
-      advisorUrl: 'https://blender.cs.illinois.edu/hengji.html'
+      // advisor: 'Prof. Heng Ji',
+      // advisorUrl: 'https://blender.cs.illinois.edu/hengji.html'
     },
     {
       institution: 'Savitribai Phule Pune University',
-      period: '2017 - 2021',
+      period: '2020 - 2024',
       degree: 'Bachelors - Computer Science, GPA - 9.1/10',
       details: ['Coursework: Data Structures, Advanced Algorithms, Object Oriented Programming, Machine Learning, Web Development, Database Systems, High Performance Computing, Software Design'],
       logo: '/assets/sppu.png',

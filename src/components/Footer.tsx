@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
       <p>
         Made with love, heart and cursor! ♥️
       </p>
-      <p> © 2025 Ninad Daithankar</p>
+      <p> © 2025 Aditya Kulkarni</p>
     </div>
   )
 }

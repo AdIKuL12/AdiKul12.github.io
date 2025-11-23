@@ -31,8 +31,8 @@ function App() {
               <Footer />
             </>
           } />
-          <Route path="/blog" element={<BlogList />} />
-          <Route path="/blog/:id" element={<BlogDetail />} />
+          {/* <Route path="/blog" element={<BlogList />} />
+          <Route path="/blog/:id" element={<BlogDetail />} /> */}
         </Routes>
       </div>
     </>
