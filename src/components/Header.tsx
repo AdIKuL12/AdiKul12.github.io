@@ -5,7 +5,7 @@ const Header: React.FC = () => {
   return (
     <header className="hero-header">
       <img 
-        src="/assets/me/trump-tower.jpeg" 
+        src="/assets/me/adikul_main.jpeg" 
         alt="Aditya Kulkarni" 
         className="hero-profile-image"
       />
