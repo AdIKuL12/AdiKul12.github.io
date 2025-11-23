@@ -24,11 +24,11 @@ function App() {
               {/* <About /> */}
               {/* <Research /> */}
               <Experience />
-              <Publications />
+              {/* <Publications /> */}
               <Education />
               {/* <Awards /> */}
-              <Misc />
-              <Footer />
+              {/* <Misc /> */}
+              {/* <Footer /> */}
             </>
           } />
           {/* <Route path="/blog" element={<BlogList />} />

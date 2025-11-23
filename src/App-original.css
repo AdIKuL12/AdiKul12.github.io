@@ -240,8 +240,8 @@ body {
 }
 
 .institution-logo {
-  width: 4rem; /* 64px equivalent */
-  height: 4rem;
+  width: 5rem; /* 64px equivalent */
+  height: 5rem;
   object-fit: contain;
   flex-shrink: 0;
 }

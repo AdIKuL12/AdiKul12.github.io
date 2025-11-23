@@ -14,32 +14,32 @@ interface ExperienceItem {
 const Experience: React.FC = () => {
   const experienceItems: ExperienceItem[] = [
     {
-      title: 'Summer Research Intern',
-      institution: 'Blender Lab - University of Illinois Urbana-Champaign',
-      period: '05/2025 - Present',
-      advisor: 'Prof. Heng Ji',
-      advisorUrl: 'https://blender.cs.illinois.edu/hengji.html',
-      topic: 'Temporal Difference Encoders',
-      logo: '/assets/uiuc.png',
-      logoAlt: 'UIUC Logo'
+      title: 'Software Intern',
+      institution: 'NASA - Jet Propulsion Laboratory',
+      period: '05/2025 - 09/2025',
+      advisor: 'Dr. Yasuhiro Hasegawa',
+      advisorUrl: 'https://science.jpl.nasa.gov/people/hasegawa/',
+      topic: 'Exoplanet Formation Simulations',
+      logo: '/assets/NASAJPL.webp',
+      logoAlt: 'NASA JPL Logo'
     },
     {
-      title: 'Graduate Student Researcher',
-      institution: 'Blender Lab - University of Illinois Urbana-Champaign',
-      period: '09/2025 - Present',
-      advisor: 'Prof. Heng Ji',
-      advisorUrl: 'https://blender.cs.illinois.edu/hengji.html',
-      topic: 'SSL - Visual Representation Learning',
-      logo: '/assets/uiuc.png',
-      logoAlt: 'UIUC Logo'
+      title: 'Research & Project Intern',
+      institution: 'L3Cube Labs - (PICT Linux User group) ',
+      period: '08/2023 - 08/2024',
+      advisor: 'Raviraj Joshi',
+      advisorUrl: 'https://www.linkedin.com/in/ravirajoshi/',
+      topic: 'Indic NLP - Finetuning LLMs for low-resource languages',
+      logo: '/assets/pict.png',
+      logoAlt: 'PICT Logo'
     },
     {
-      title: 'Software Engineer - Data Virtualization',
-      institution: 'eQ Technologic',
-      period: '08/2021 - 07/2024',
-      topic: 'SSL - Visual Representation Learning',
-      logo: '/assets/eq-logo.webp',
-      logoAlt: 'eQ Logo'
+      title: 'Software Intern',
+      institution: 'Periwinkle Technologies Pvt. Ltd.',
+      period: '01/2023 - 06/2023',
+      topic: 'ML models for scratch detection',
+      logo: '/assets/periwinkle.png',
+      logoAlt: 'Periwinkle Logo'
     }
   ]
 

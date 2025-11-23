@@ -9,21 +9,22 @@ const Header: React.FC = () => {
         alt="Aditya Kulkarni" 
         className="hero-profile-image"
       />
-      <h1 className="hero-title">Hey, I'm Aditya.</h1>
+      <h1 className="hero-title">Hey, I'm Aditya Kulkarni.</h1>
       <div className="hero-about">
         <p>
-          I'm a researcher and engineer exploring cognitively inspired foundation models to learn efficient and meaningful representations from video data.
-          {/* I'm a researcher currently working on self-supervised learning, particularly visual representation learning. */}
+          I'm a Computer Science Graduate student at UIUC, focused on Distributed Systems, Machine Learning, and Large-Scale Data Engineering.
+
+
         </p>
         <p>
-          I'm pursuing my Masters in CS at UIUC, where I also work with the  <a href="https://blender.cs.illinois.edu/people/" target="_blank" rel="noopener noreferrer">Blender Lab</a> advised by  <a href="https://blender.cs.illinois.edu/hengji.html" target="_blank" rel="noopener noreferrer">Prof. Heng Ji</a>.
-          Previously, I worked on the Data Virtualization team at <a href="https://1eq.com" target="_blank" rel="noopener noreferrer">eQ</a> where I built lots of connectors for large-scale data integration.
+        I've previously worked at: NASA Jet Propulsion Laboratory (ML & exoplanet research), L3Cube (multilingual NLP & STEM automation), and Periwinkle Technologies (computer vision & ML pipelines).
+
         </p>
         <p>
-          I'm extremely curious about what makes us intelligent, and how we could replicate it. In general, I'm interested in world models, cognitive neuroscience & psychology. 
+        I am innately passionate about building scalable backend systems, intelligent ML-driven applications, and distributed systems. I'm looking forward to New Grad Software Engineering roles in backend, distributed systems, ML engineering, and cloud infrastructure. 
         </p>
         <p>
-          Reach me at <a href="mailto:aak14@illinois.edu">aak14 [at] illinois [dot] edu</a>.
+          Reach me at <a href="mailto:aak14@illinois.edu">aak14 [at] illinois [dot] edu</a> or <a href="mailto:adityakulkarni2501@gmail.com">adityakulkarni2501 [at] gmail [dot] com</a>.
         </p>
       </div>
       <div className="hero-social-row">
@@ -31,7 +32,7 @@ const Header: React.FC = () => {
         {/* <a href="#" aria-label="Scholar" className="hero-social-icon"><i className="fa-solid fa-graduation-cap"></i></a> */}
         <a href="https://github.com/AdIKuL12" aria-label="GitHub" className="hero-social-icon" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-github"></i></a>
         <a href="https://www.linkedin.com/in/adi-kul12/" aria-label="LinkedIn" className="hero-social-icon"><i className="fa-brands fa-linkedin-in"></i></a>
-        <Link to="/blog" className="blog-btn-inline">thoughts <i className="fa-solid fa-chevron-right" style={{paddingLeft:"0.5rem"}}></i></Link>
+        {/* <Link to="/blog" className="blog-btn-inline">thoughts <i className="fa-solid fa-chevron-right" style={{paddingLeft:"0.5rem"}}></i></Link> */}
       </div>
       {/* <div className="hero-actions">
         <a href="#" className="hero-btn">Notes</a>
