@@ -267,6 +267,7 @@ a {
 .education-item,
 .experience-item {
   display: flex;
+  align-items: center;
   gap: 1rem;
   margin-bottom: 1.5rem;
 }
@@ -306,8 +307,8 @@ a {
 }
 
 .institution-logo {
-  width: 5rem; /* 64px equivalent */
-  height: 5rem;
+  width: 10rem; /* 64px equivalent */
+  height: 10rem;
   object-fit: contain;
   flex-shrink: 0;
 }
