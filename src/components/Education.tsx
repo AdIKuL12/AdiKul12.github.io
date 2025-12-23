@@ -16,7 +16,7 @@ const Education: React.FC = () => {
     {
       institution: 'University of Illinois Urbana-Champaign',
       period: '2024 - ongoing',
-      degree: 'Masters - Computer Science, GPA - 3.83/4',
+      degree: 'Masters - Computer Science, GPA - 3.87/4',
       details: ['Coursework: Distributed Systems, Advanced Database Systems, Machine Learning for Software Engineering, Hot Topics for Data Management, Cloud Computing, Software Engineering, Artificial Intelligence, Database Management Systems'],
       logo: '/assets/uiuc.png',
       logoAlt: 'UIUC Logo',
