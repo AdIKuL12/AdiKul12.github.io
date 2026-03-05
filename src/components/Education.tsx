@@ -26,7 +26,7 @@ const Education: React.FC = () => {
     {
       institution: 'Savitribai Phule Pune University',
       period: '2020 - 2024',
-      degree: 'Bachelors - Computer Science, GPA - 9.1/10',
+      degree: 'Bachelors - Computer Science, GPA - 3.7/4',
       details: ['Coursework: Data Structures, Advanced Algorithms, Object Oriented Programming, Machine Learning, Web Development, Database Systems, High Performance Computing, Software Design'],
       logo: '/assets/sppu.png',
       logoAlt: 'SPPU Logo'
