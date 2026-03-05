@@ -28,7 +28,7 @@ const Header: React.FC = () => {
         </p>
       </div>
       <div className="hero-social-row">
-        <a href="/aak14resume.pdf" aria-label="CV" className="hero-social-icon" target="_blank" rel="noopener noreferrer"><i className="fa-regular fa-file-lines"></i></a>
+        <a href="/public/AdityaKulkarni_Resume_SWE.pdf" aria-label="CV" className="hero-social-icon" target="_blank" rel="noopener noreferrer"><i className="fa-regular fa-file-lines"></i></a>
         {/* <a href="#" aria-label="Scholar" className="hero-social-icon"><i className="fa-solid fa-graduation-cap"></i></a> */}
         <a href="https://github.com/AdIKuL12" aria-label="GitHub" className="hero-social-icon" target="_blank" rel="noopener noreferrer"><i className="fa-brands fa-github"></i></a>
         <a href="https://www.linkedin.com/in/adi-kul12/" aria-label="LinkedIn" className="hero-social-icon"><i className="fa-brands fa-linkedin-in"></i></a>
