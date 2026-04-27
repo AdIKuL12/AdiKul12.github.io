@@ -14,6 +14,16 @@ interface ExperienceItem {
 const Experience: React.FC = () => {
   const experienceItems: ExperienceItem[] = [
     {
+      title: 'R&D S&E Data Scientist',
+      institution: 'Sandia National Laboratories',
+      period: '5/2026 - current',
+      // advisor: 'Dr. Yasuhiro Hasegawa',
+      // advisorUrl: 'https://science.jpl.nasa.gov/people/hasegawa/',
+      topic: 'Data Science for Genesis Project (US Gov.)',
+      logo: '/assets/Sandia_National_Laboratories_logo.svg.png',
+      logoAlt: 'Sandia National Laboratories Logo'
+    },
+    {
       title: 'Software Intern',
       institution: 'NASA - Jet Propulsion Laboratory',
       period: '05/2025 - 09/2025',

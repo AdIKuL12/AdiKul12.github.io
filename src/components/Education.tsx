@@ -15,7 +15,7 @@ const Education: React.FC = () => {
   const educationItems: EducationItem[] = [
     {
       institution: 'University of Illinois Urbana-Champaign',
-      period: '2024 - ongoing',
+      period: '2024 - 2025',
       degree: 'Masters - Computer Science, GPA - 3.87/4',
       details: ['Coursework: Distributed Systems, Advanced Database Systems, Machine Learning for Software Engineering, Hot Topics for Data Management, Cloud Computing, Software Engineering, Artificial Intelligence, Database Management Systems'],
       logo: '/assets/uiuc.png',
