@@ -26,6 +26,9 @@ const Header: React.FC = () => {
         <p>
           Reach me at <a href="mailto:aak14@illinois.edu">aak14 [at] illinois [dot] edu</a> or <a href="mailto:adityakulkarni2501@gmail.com">adityakulkarni2501 [at] gmail [dot] com</a>.
         </p>
+        <p>
+          Citizenship - United States of America.
+        </p>
       </div>
       <div className="hero-social-row">
         <a href="/AdityaKulkarni_Resume_SWE.pdf" aria-label="CV" className="hero-social-icon" target="_blank" rel="noopener noreferrer"><i className="fa-regular fa-file-lines"></i></a>
