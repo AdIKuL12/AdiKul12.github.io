@@ -14,17 +14,17 @@ interface ExperienceItem {
 
 const Experience: React.FC = () => {
   const experienceItems: ExperienceItem[] = [
-    // {
-    //   title: 'R&D Data Scientist',
-    //   institution: 'Sandia National Laboratories',
-    //   period: '5/2026 - current',
-    //   location: 'Albuquerque, New Mexico',
-    //   // advisor: 'Dr. Yasuhiro Hasegawa',
-    //   // advisorUrl: 'https://science.jpl.nasa.gov/people/hasegawa/',
-    //   topic: 'Data Science for Genesis Project (US Gov.)',
-    //   logo: '/assets/Sandia_National_Laboratories_logo.svg.png',
-    //   logoAlt: 'Sandia National Laboratories Logo'
-    // },
+    {
+      title: 'R&D Data Scientist',
+      institution: 'Sandia National Laboratories',
+      period: '5/2026 - current',
+      location: 'Albuquerque, New Mexico',
+      // advisor: 'Dr. Yasuhiro Hasegawa',
+      // advisorUrl: 'https://science.jpl.nasa.gov/people/hasegawa/',
+      topic: '',
+      logo: '/assets/Sandia_National_Laboratories_logo.svg.png',
+      logoAlt: 'Sandia National Laboratories Logo'
+    },
     {
       title: 'Software Intern',
       institution: 'NASA - Jet Propulsion Laboratory',
